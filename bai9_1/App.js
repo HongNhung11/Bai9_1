@@ -172,7 +172,7 @@ function ProfileScreen() {
       <View style={styles.profileHeader} />
       <View style={styles.avatar} />
 
-      <Text style={styles.profileName}>Hung Nguyen</Text>
+      <Text style={styles.profileName}>Nhung Nguyen</Text>
       <Text style={styles.profileRole}>Mobile developer</Text>
       <Text style={styles.profileBio}>
         I have above 5 years of experience in native mobile apps development,
